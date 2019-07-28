@@ -7,7 +7,7 @@ vorlage [Optionen] [CR-Datei1] [CR-Datei2] [...] [CR-DateiXY]
 ```
 Für nicht so konsolenerfahrene:
 
-Optionen, CR-Datei1 usw. sind sogenannte Parameter, sprich zusätzliche Informationen die man dem Programm mitteilen will, das man gerade aufruft. Das Programm in diesem Fall ist Vorlage. Die Schreibweise in eckigen Klammern bedeutet dass der Parameter optional ist, also dass er angegeben werden kann aber nicht muss. In diesem Fall könnte ich also Vorlage starten ohne irgendwelche Parameter angeben zu müssen.
+`Optionen`, `CR-Datei1` usw. sind sogenannte Parameter, sprich zusätzliche Informationen die man dem Programm mitteilen will, das man gerade aufruft. Das Programm in diesem Fall ist Vorlage. Die Schreibweise in eckigen Klammern bedeutet dass der Parameter optional ist, also dass er angegeben werden kann aber nicht muss. In diesem Fall könnte ich also Vorlage starten ohne irgendwelche Parameter angeben zu müssen.
 
 ## Beschreibung
 
