@@ -13,7 +13,7 @@ Für nicht so konsolenerfahrene:
 
 Vorlage ist für die Benutzung von einer Konsole (Kommandozeile oder Eingabeaufforderung, unter Win32 fälschlicherweise auch oft "DOS-Fenster" genannt) aus gedacht. Es gibt aber alternative Benutzungsmöglichkeiten, auf die weiter unten noch eingegangen wird.
 
-Die CR-Dateien (Computer-Report-Dateien) können in nahezu beliebiger Reihenfolge angegeben werden, da Vorlage sie intern eh nach Bedarf sortiert und verwendet. Einzige Einschränkung ist: Wenn der erste CR keinen gültigen VERSION-Kopf mit einer Angabe des Spiel-Namens (z.B. "Eressea";Spiel) enthält, muß das Spiel mit der Option '-cfg' festgelegt werden.
+Die CR-Dateien (Computer-Report-Dateien) können in nahezu beliebiger Reihenfolge angegeben werden, da Vorlage sie intern eh nach Bedarf sortiert und verwendet. Einzige Einschränkung ist: Wenn der erste CR keinen gültigen `VERSION`-Kopf mit einer Angabe des Spiel-Namens (z.B. `"Eressea";Spiel`) enthält, muß das Spiel mit der Option `-cfg` festgelegt werden.
 
 ## Optionen
 
