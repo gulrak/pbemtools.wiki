@@ -8,7 +8,7 @@
   * [[Metabef.-Ausdruecke|VorlageDokuMetabefehlsAusdruecke]]
   * [[Metabefehls-Syntax|VorlageDokuMetabefehlsSyntax]]
   * [[Regulaere Ausdruecke|VorlageDokuRegulaereAusdruecke]]
-  * [[VordefinierteVariablen|VorlageDokuVordefinierteVariablen]]
+  * [[Vordefinierte Variablen|VorlageDokuVordefinierteVariablen]]
 * [[Funktionen|VorlageDokuFunktionen]]
   * [[abs()|VorlageDokuFcnAbs]]
   * [[after()|VorlageDokuFcnAfter]]
