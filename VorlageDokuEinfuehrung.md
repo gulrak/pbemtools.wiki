@@ -21,14 +21,14 @@ Die Skriptsprache von Vorlage kann in drei Komponenten eingeteilt werden. Diese 
 
 Die die drei Bereiche sind:
 
-[[Metabefehls-Syntax|VorlageDokuMetabefehlsSyntax]]\
+**[[Metabefehls-Syntax|VorlageDokuMetabefehlsSyntax]]**\
 Dieser Abschnitt erklärt die Verwendung und Mischung von Metabefehlen und den normalen Befehlen eines PBEMs.
 
-[[Metabefehls-Ausdrücke|VorlageDokuMetabefehlsAusdruecke]]\
+**[[Metabefehls-Ausdrücke|VorlageDokuMetabefehlsAusdruecke]]**\
 Dieser Abschnitt befasst sich mit Ausdrücken um, Werte für Variable oder Parameter für Befehle zu berechnen.
 
-[[Reguläre Ausdrücke|VorlageDokuRegulaereAusdruecke]]\
+**[[Reguläre Ausdrücke|VorlageDokuRegulaereAusdruecke]]**\
 In diesem Abschnitt wird auf die von Perl entliehenen Ausdrücke zum Mustervergleich eingegangen, die für einige Text-Funktionen in Vorlage verwendet werden.
 
-[[vordefinierte Variablen|VorlageDokuVordefinierteVariablen]]\
+**[[vordefinierte Variablen|VorlageDokuVordefinierteVariablen]]**\
 Diese Seite beschreibt die Variablen die der Interpreter schon erzeugt.
