@@ -106,5 +106,5 @@
   * [[unit|VorlageDokuObjUnit]]
 * [[Anhang||VorlageDokuAnhang]]
   * [[Danksagungen|VorlageDokuDanksagungen]]
-  * [[SkriptDebugger|VorlageDokuSkriptDebugger]]
-  * [[VorlageFAQ|VorlageDokuFAQ]]
+  * [[Skript-Debugger|VorlageDokuSkriptDebugger]]
+  * [[Vorlage-FAQ|VorlageDokuFAQ]]
