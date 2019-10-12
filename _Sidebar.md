@@ -104,7 +104,7 @@
   * [[ship|VorlageDokuObjShip]]
   * [[things|VorlageDokuObjThings]]
   * [[unit|VorlageDokuObjUnit]]
-* [[Anhang||VorlageDokuAnhang]]
+* [[Anhang|VorlageDokuAnhang]]
   * [[Danksagungen|VorlageDokuDanksagungen]]
   * [[Skript-Debugger|VorlageDokuSkriptDebugger]]
   * [[Vorlage-FAQ|VorlageDokuVorlageFAQ]]
