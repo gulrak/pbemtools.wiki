@@ -2,19 +2,15 @@
 
 #### Warum gibst Du den Source nicht heraus? Ist Vorlage so geheim? 
 
-Ich habe, weil ich ursprünglich nicht vorhatte Vorlage überhaupt zu veröffentlichen,
-und weil auch ich ein fauler Mensch bin, Templates und Klassen verwendet deren
-Benutzung mir erlaubt ist, die Veröffentlichung des Quelltextes jedoch nicht. Nun
-kann man darüber streiten ob das klug war, aber die Tatsache bleibt bestehen. Solange
-ich also nicht eine Version ohne diese Anteile schreibe, kann der Source nicht
-freigegeben werden.
+Das ist eine sehr lange Geschichte, die ich nun damit abkürzen will, das sich das ändern wird.
+Ich habe mir vorgenommen das 20. Jahr dieses Projektes zum Anlass zu nehmen, es zu entstauben,
+nicht veröffentlichbaren Code zu ersetzen und nach einigen Releases die hoffentlich von Spielern
+als Fortschritt abgenickt werden, den Quelltext hier zu veröffentlichen. Sicher würde ich
+vieles heute anders implementieren, aber trotzdem wäre es schade um die viele Arbeit. :wink:
 
-Es ist leider sehr schwierig diese Teile zu entfernen, weil sie
-sehr tiefgreifend in Vorlage verwendet werden und das Programm quasi darum aufgebaut
-ist. Ich habe schon vor langer Zeit begonnen eine Version ohne solche Klassen
-zu schreiben, aber meine Zeit reicht kaum, dort nennenswerte Fortschritte zu erzielen,
-darum wird dies wohl noch eine Weile dauern. Einen auch nur geschätzten Termin gebe
-ich nicht bekannt, da ich damit schonmal gründlich daneben lag. :wink:
+Also, kein genaues Datum, vielleicht nicht pünktlich vor dem Jahresende, sicher nicht mehr als
+ein paar Monate ab jetzt, dann ist der soweit möglich entstaubte Source hier unter 3-Clause-BSD
+zu finden.
 
 ----
 
