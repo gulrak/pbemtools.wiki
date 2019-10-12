@@ -107,4 +107,4 @@
 * [[Anhang||VorlageDokuAnhang]]
   * [[Danksagungen|VorlageDokuDanksagungen]]
   * [[Skript-Debugger|VorlageDokuSkriptDebugger]]
-  * [[Vorlage-FAQ|VorlageDokuFAQ]]
+  * [[Vorlage-FAQ|VorlageDokuVorlageFAQ]]
