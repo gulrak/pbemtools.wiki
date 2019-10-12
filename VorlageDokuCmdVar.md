@@ -16,7 +16,7 @@ Der Befehl erlaubt es Variable anzulegen. Verwendet man ihn außerhalb von Funkt
 
 ## Parameter 
 <dl>
-<tr><td  bgcolor="#E0E0E0"> $Var1<br />$Var2<br />$Var3<br />  </td><td  bgcolor="#E0E0E0"> Bezeichner der Variablen die angelegt werden sollen. Groß- und Kleinschreibung wird unterschieden.  </td></tr>
+<dt><code>$Var1</code><br><code>$Var2</code><br><code>$Var3</code></dt><dd>Bezeichner der Variablen die angelegt werden sollen. Groß- und Kleinschreibung wird unterschieden.</dd>
 </dl>
 
 ## Beispiel 

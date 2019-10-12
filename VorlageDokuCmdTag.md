@@ -10,7 +10,7 @@ Einfügen von Tags in den CR
 
 ## Beschreibung 
 
-Der Befehl erlaubt es bei Verwendung mit Option `'-cr'`, in den erzeugten Report zusätzliche Tags einzufügen. So könnte z.B. mit `'[[#tag|VorlageDokuCmdTag]] EINHEIT bestaetigt 1'` ein CR-Eintrag `'1;bestaetigt'` für die aktuelle Einheit erzeugt werden. Das würde z.B. in Zusammenarbeit mit Magellan bewirken, das die aktuelle Einheit als bereits bearbeitet gilt.
+Der Befehl erlaubt es bei Verwendung mit Option `'-cr'`, in den erzeugten Report zusätzliche Tags einzufügen. So könnte z.B. mit `'#tag EINHEIT bestaetigt 1'` ein CR-Eintrag `'1;bestaetigt'` für die aktuelle Einheit erzeugt werden. Das würde z.B. in Zusammenarbeit mit Magellan bewirken, das die aktuelle Einheit als bereits bearbeitet gilt.
 
 Der Befehl arbeitet nur nur für SCHIFF-, BURG-, REGION- und EINHEIT-Blöcke. Innerhalb von [[OnRegion|VorlageDokuOnRegion]]/EndRegion bzw. innerhalb von [[OnUnit|VorlageDokuOnUnit]]/EndUnit kann man für REGION oder EINHEIT auf die Angabe der Nummer verzichten ausserhalb deren Kontextes und für SCHIFF oder BURG ist immer die Angabe der Nummer nötig.
 

@@ -4,7 +4,7 @@ Um Fehler in komplexen Skripten zu finden hat Vorlage einen Debugger, mit dem ma
 
 ## Aktivierung 
 
-Der Debugger wird mittels `'[[#trace|VorlageDokuCmdTrace]] 2'` aktiviert. Es erfolgt eine Ausgabe der als nächstes auszuführenden Befehlszeile, sowie der lokalen Variablen nebst Inhalt.
+Der Debugger wird mittels `'#trace 2'` aktiviert. Es erfolgt eine Ausgabe der als nächstes auszuführenden Befehlszeile, sowie der lokalen Variablen nebst Inhalt.
 
 Man kann den Debugger aber auch aus dem Lauf heraus aktivieren indem man CTRL+BRK beziehungsweise auf deutschen Tastaturen STRG+UNTBR drückt. (Diese Funktion ist zur zeit nur unter Win32 realisiert.)
 
