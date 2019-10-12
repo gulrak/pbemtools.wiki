@@ -11,10 +11,14 @@ Text hinter Muster extrahieren
 
 Die Funktion gibt alles von dem String `txt` nach dem ersten Treffer des regulären Ausdrucks `rexp` zurück bzw. einen leeren String, falls es keinen Treffer für den regulären Ausdruck `rexp` innerhalb des Strings `txt` gibt. Vorlages reguläre Ausdrücke nutzen im Prinzip die Perl-Syntax, mit der Abweichung das Backslashes doppelt geschrieben werden müssen.
 
-| Parameter | Beschreibung  |
-|---|---|
-| `txt` | Textausdruck, dessen Ende extrahiert werden soll. |
-| `rexp` | Regulärer Ausdruck, nach dessen ersten Auftreten alles als Ergebnis geliefert wird. |
+## Parameter
+
+<dl>
+  <dt><code>txt</code></dt>
+  <dd>Textausdruck, dessen Ende extrahiert werden soll.</dd>
+  <dt><code>rexp</code></dt>
+  <dd>Regulärer Ausdruck, nach dessen ersten Auftreten alles als Ergebnis geliefert wird.</dd>
+</dl>
 
 ## Beispiel
 ```
