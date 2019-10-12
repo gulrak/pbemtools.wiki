@@ -38,8 +38,8 @@ $u[0]=['geht','auch',['geschachtelt']]
 ; zugewiesen
 ```
 
-**Achtung:** <em>Es ist nicht möglich `[#array](CmdArray.html)` innerhalb der Zugvorlage (bzw. dem CR) zu verwenden.</em>
+**Achtung:** _Es ist nicht möglich [[#array|CmdArray.html]] innerhalb der Zugvorlage (bzw. dem CR) zu verwenden._
 
 ## Referenzen 
 
-[#dict](CmdDict.html), [#var](CmdVar.html)
+[[#dict|VorlageDokuCmdDict]], [[#var|VorlageDokuCmdVar]]
