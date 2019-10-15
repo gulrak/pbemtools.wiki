@@ -53,6 +53,7 @@
 * [[Metabefehle|VorlageDokuMetabefehle]]
   * [[#after|VorlageDokuCmdAfter]]
   * [[#array|VorlageDokuCmdArray]]
+  * [[#assert|VorlageDokuCmdAssert]]
   * [[#break|VorlageDokuCmdBreak]]
   * [[#call|VorlageDokuCmdCall]]
   * [[#config|VorlageDokuCmdConfig]]
