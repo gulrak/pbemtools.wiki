@@ -1,10 +1,10 @@
-# Vorlage V1.6
+# Vorlage V1.7.2
 ## PBeM-Zugvorlagen-Generator
-Copyright (C) 1999-2008 by Steffen Schümann
+Copyright (C) 1999-2019 by Steffen Schümann
 
 **EMail:** s.schuemann@pobox.com\
 **Support:** s.schuemann@yahoogroups.com\
-**Web:** [https://www.gulrak.de](https://www.gulrak.de)\
+**Web:** [https://gulrak.de](https://gulrak.de)\
 **Dokumentation:** Steffen Schümann, Guido Saßmannshausen sowie einige freiwillige Helfer
 
 _Metabefehle inspiriert durch Georg Edelmayers PERL-Vorlagen-Generator._
