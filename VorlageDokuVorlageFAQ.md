@@ -65,6 +65,21 @@ Dabei bedeuten:
 <dt><code>"SUBBLKn"</code></dt><dd>Namen der in diesem Block erlaubten Subblöcke</dd>
 </dl>
 
+**Beispiel:**
+
+In der aktuellen Eressea-Konfiguration wird dies schon verwendet um die Blöcke
+`ISLAND` und `LETZTEPREISE` zu unterstützen die aus anderen Tools und nicht aus
+dem Server-CR stammen:
+
+```
+[CRHierarchy]
+"VERSION", 0,0,0,0, "ISLAND"
+"REGION", 0,0,0,0, "LETZTEPREISE"
+"ISLAND", 1,0,0,1, "nummer"
+"LETZTEPREISE", 0,0,0,0
+```
+Man sieht, das man immer auch den Parent-Block auflisten muss, aber die Flags von bekannten Blöcken, hier `VERSION` und `REGION` werden ignoriert und sollten auf `0`gesetzt werden. 
+
 **ACHTUNG:** `[CRHierarchy]` ist ein experimentelles Feature, das nicht durchgängig
 von Vorlage benutzt wird; das bedeutet, man kann zwar neue Blöcke
 damit in Vorlage einbinden, aber bestehende dürfen damit nicht
