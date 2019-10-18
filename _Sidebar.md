@@ -16,7 +16,7 @@
   * [[antoi()|VorlageDokuFcnAntoi]]
   * [[before()|VorlageDokuFcnBefore]]
   * [[ceil()|VorlageDokuFcnCeil]]
-  * [[change()|VorlageDokuFcnCeil]]
+  * [[change()|VorlageDokuFcnChange]]
   * [[close()|VorlageDokuFcnClose]]
   * [[crop()|VorlageDokuFcnCrop]]
   * [[equals()|VorlageDokuFcnEquals]]
