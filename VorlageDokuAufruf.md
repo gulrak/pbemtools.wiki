@@ -47,14 +47,11 @@ Die CR-Dateien (Computer-Report-Dateien) können in nahezu beliebiger Reihenfolg
 <dt><code>-k</code></dt><dd> Die Angabe dieser Option bewirkt die Ausgabe einer Umgebungskarte und von Regionsinfos zu Beginn jedes Regionsbereiches, und es wird etwa folgendes erzeugt:
 </dd>
 </dl>
-<table border="0" width="100%">
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>
 <pre>
  ;  H S  |Bauern:   453|Silber: 17278|Unterhalt:  810|
  ; S B . |Rekruten:  22|Eisen:    513|Gewinn:    1812|
  ;  E .  |Pferde:    13|Laen:       0|Baeume:       0|
 </pre>
-</td></tr></table>
 <dl>
 <dt><code>-kk</code></dt><dd> Erzeugt eine Karte zu Beginn der Vorlage, die alle Regionen des Basis-Reports enthält und bei der die Lücken durch evtl. vorhandene Infos aus anderen CRs ergänzt wurden.
 </dd>
@@ -118,7 +115,7 @@ Die CR-Dateien (Computer-Report-Dateien) können in nahezu beliebiger Reihenfolg
 </dd>
 <dt><code>-t</code></dt><dd> Um die Talentwerte der Einheiten in der Zugvorlage sehen zu können, muss diese Option verwendet werden.
 </dd>
-<dt><code>-td</code></dt><dd> Diese Option bewirkt (wie <code>-t</code>) die Anzeige der Talentwerte, aber zusätzlich werden, falls auch ein Report der Vorrunde übergeben wurde, auch die Änderungen angezeigt. Dies ist vor allem für Dämonen und Orks interessant.
+<dt><code>-td</code></dt><dd> Diese Option bewirkt (wie <code>-t</code>) die Anzeige der Talentwerte, aber zusätzlich werden, falls auch ein Report der Vorrunde übergeben wurde, auch die Änderungen angezeigt. Dies ist vor allem für Spiele mit sich vermehrenden Rassen interessant.
 </dd>
 <dt><code>-u</code></dt><dd> Durch Angabe dieser Option gibt Vorlage auch die fremden Einheiten in einer Region in einem dem Normal-Report nachempfundenen Kommentar aus.
 </dd>
