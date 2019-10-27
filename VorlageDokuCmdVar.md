@@ -5,7 +5,10 @@ Deklaration von Variablen
 Syntax
 
 ```
-#var $Var1 [$Var2 [$Var3 [...]]]
+#var $Var1 [$Var2 [$Var3 [...]]]    ; bis v1.7.2
+```
+```
+#var $Var1[=<expr>] [$Var2[=<expr>] [$Var3[=<expr>] [...]]]    ; ab v1.7.3
 ```
 
 ## Beschreibung 
@@ -17,6 +20,7 @@ Der Befehl erlaubt es Variable anzulegen. Verwendet man ihn außerhalb von Funkt
 ## Parameter 
 <dl>
 <dt><code>$Var1</code><br><code>$Var2</code><br><code>$Var3</code></dt><dd>Bezeichner der Variablen die angelegt werden sollen. Groß- und Kleinschreibung wird unterschieden.</dd>
+<dt><code>expr</code></dt><dd>Ab v1.7.3 kann eine Variable gleich mit einem Ausdruck initialisiert werden.</dd>
 </dl>
 
 ## Beispiel 
