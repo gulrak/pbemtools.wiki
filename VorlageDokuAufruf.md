@@ -75,6 +75,8 @@ Die CR-Dateien (Computer-Report-Dateien) können in nahezu beliebiger Reihenfolg
 </dd>
 <dt><code>-n</code></dt><dd> Mit dieser Option werden Nachrichten aus dem Computer-Report, die eine Region betreffen, dieser zugeordnet und mit den Regionsinfos ausgegeben. Nachrichten, die Einheiten betreffen, diesen (auch mehreren) zugeordnet und dort ausgegeben.
 </dd>
+<dt><code>--no-battle-messages</code></dt><dd>Blendet Detail-Messages zu Kämpfen aus, die ab v1.7.3 mit <code>-n</code> in der Zugvorlage erscheinen. [<i>ab v1.7.3</i>]
+</dd>
 <dt><code>-nrzv</code></dt><dd> Erzeugt eine Zugvorlage, die sich möglichst nah an der originalen im NR orientiert.
 </dd>
 <dt><code>-nv</code></dt><dd> Die Option unterdrückt die Ausgabe der Zugvorlage komplett.
@@ -83,7 +85,7 @@ Die CR-Dateien (Computer-Report-Dateien) können in nahezu beliebiger Reihenfolg
 </dd>
 <dt><code>-ox ext</code></dt><dd> Ähnlich wie <code>-o</code> sorgt diese Option für die Ausgabe in eine Datei. Dabei wird als Dateiname der Name und Pfad des Basis-Computer-Reportes verwendet, die Endung hingegen durch ext ersetzt. Existiert diese schon, so wird sie nur überschrieben, wenn <code>-f</code> verwendet wird, sonst abgebrochen.<br /> :information_source: **<em>Achtung:</em>** <em>Zusammen mit Option <code>-cr</code> und dem Parameter <code>cr</code> für die Option <code>-ox</code> hat dies ein Überschreiben des Ausgangs-Reportes zur Folge, wenn Überschreiben erlaubt ist. Daher ist bei Benutzung von <code>-ox</code> zusammen mit <code>-cr</code> Vorsicht geboten!</em>
 </dd>
-<dt><code>--output-encoding e</code></dt><dd> Legt den Zeichensatz für Ausgaben fest, erlaubt sind <code>iso-8859-1</code>, <code>macroman</code> sowie <code>cp437</code> und <code>cp850</code>, wobei <code>iso-8859-1</code> der Default ist.
+<dt><code>--output-encoding e</code></dt><dd> Legt den Zeichensatz für Ausgaben fest, erlaubt sind <code>iso-8859-1</code>, <code>macroman</code> sowie <code>cp437</code> und <code>cp850</code> sowie ab Version v1.7.3 <code>utf-8</code>. Der Default ist <code>iso-8859-1</code>.
 </dd>
 <dt><code>-p n</code></dt><dd> Diese Option legt fest, für welchen Spieler die Vorlage erstellt wird, wenn Computer-Reports von verschiedenen Spielern übergeben werden. Wird sie nicht verwendet, erstellt Vorlage für jeden Spieler, von dem ein Report aus der aktuellen Runde übergeben wurde, auch eine Zugvorlage. Dies macht nur Sinn, wenn die Option <code>-ox</code> verwendet wird, da sonst alle Zugvorlagen in eine Datei geleitet werden und von Hand zerlegt werden müssten.
 </dd>
@@ -133,7 +135,9 @@ Die CR-Dateien (Computer-Report-Dateien) können in nahezu beliebiger Reihenfolg
 </dd>
 <dt><code>--version2</code></dt><dd> Für Konstrukte die ab Version 2 nicht mehr unterstützt werden wird eine Warnung erzeugt.
 </dd>
-<dt><code>-w len</code></dt><dd> Hiermit wird Vorlage angewiesen, beim Erzeugen der Zugvorlage die Info-Zeilen auf <code>len</code> Zeichen Länge zu begrenzen und im Zweifelsfall umzubrechen. Die angegebene Länge darf 40 nicht unterschreiten.
+<dt><code>-w len</code></dt><dd> Hiermit wird Vorlage angewiesen, beim Erzeugen der Zugvorlage die Info-Zeilen auf <code>len</code> Zeichen Länge zu begrenzen und im Zweifelsfall umzubrechen. Die angegebene Länge darf 40 nicht unterschreiten. Der Default ist 100.
+</dd>
+<dt><code>-wc len</code></dt><dd> Ähnlich der Option <code>-w l</code>, aber wirkt nur auf Eressea-Befehlszeilen, nicht auf Kommentare. Die angegebene Länge darf 40 nicht unterschreiten, der Default ist der Wert der mit <code>-w l</code> gesetzt wurde. [<i>ab v1.7.3</i>]
 </dd>
 <dt><code>-wait</code></dt><dd> Vorlage wartet bei Angabe dieser Option am Ende der Ausführung auf einen Druck auf die Eingabetaste. Dies ist vor allem interessant für fernbediente Aufrufe (z.B. aus WinVorlage), um dort Gelegenheit zu erhalten, die Ausgaben von Vorlage zu lesen.
 </dd>
