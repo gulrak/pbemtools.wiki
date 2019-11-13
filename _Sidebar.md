@@ -101,7 +101,7 @@
   * [[preise|VorlageDokuObjPreise]]
   * [[races|VorlageDokuObjRaces]]
   * [[region|VorlageDokuObjRegion]]
-  * [[report|VorlageDokuObjRegion]]
+  * [[report|VorlageDokuObjReport]]
   * [[ship|VorlageDokuObjShip]]
   * [[things|VorlageDokuObjThings]]
   * [[unit|VorlageDokuObjUnit]]
