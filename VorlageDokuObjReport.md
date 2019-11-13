@@ -20,8 +20,8 @@ wobei im zweiten Fall eine Runden-Distanz angegeben werden kann, also z.B. -1 f�
 <dt><code>Message[&lt;idx&gt;].&lt;Attribut&gt;</code></dt><dd> Nachrichten des Bezugsreports. Attribute: <code>rendered</code> f체r den Text der Nachricht, sowie alle anderen Attribute eines <code>MESSAGE</code> Blocks  </dd>
 <dt><code>Partei</code></dt><dd> Gibt die Nummer der Partei an (Basis h채ng von Config Datei ab)  </dd>
 <dt><code>Personen</code></dt><dd> Enth채lt die Anzahl der Personen dieser Partei  </dd>
-<dt><code>[[region|VorlageDokuObjRegion]].size</code></dt><dd> Anzahl der Regionen im Report  </dd>
-<dt><code>[[region|VorlageDokuObjRegion]][&lt;idx&gt;]</code></dt><dd> Unterobjekt zum Zugriff auf die Regionen im Report  </dd>
+<dt><code>region.size</code></dt><dd> Anzahl der Regionen im Report  </dd>
+<dt><code>region[&lt;idx&gt;]</code></dt><dd> Unterobjekt zum Zugriff auf die Regionen im Report  </dd>
 <dt><code>Rekrutierungskosten</code></dt><dd> Die Rassenspezifischen Kosten, die man f체r eine Person zahlt (z.B. 110 beim Zwerg in Eressea)  </dd>
 <dt><code>Runde</code></dt><dd> Die Auswertungsrunde (z.B. 159 im M채rz 14 bei Eresseas alter Zeitrechnung)  </dd>
 <dt><code>Spiel</code></dt><dd> Enth채lt den Namen des Spiels, aus dem der Report stammt (sofern vorhanden, default "Eressea" o. "Empiria" je nach Version des CR) (ab Build 440)  </dd>
