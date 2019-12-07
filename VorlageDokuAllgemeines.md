@@ -1,4 +1,4 @@
-# Vorlage V1.7.2
+# Vorlage V1.7.3
 ## PBeM-Zugvorlagen-Generator
 Copyright (C) 1999-2019 by Steffen Schümann
 
