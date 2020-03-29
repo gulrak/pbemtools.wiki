@@ -21,6 +21,7 @@ Index kann dabei eine Zahl von `0` bis `region.ship.size-1` sein.
 ## Attribute 
 
 <dl>
+<dt><code>Anzahl</code></dt><dd> Anzahl der Schiffe einer Flotte (ab v1.7, wenn das Spiel Flotten unterstützt)</dd>
 <dt><code>Beschr</code></dt><dd> Beschreibung des Schiffes  </dd>
 <dt><code>Effects.size</code></dt><dd> Anzahl der Effekte, die auf das Schiff wirken  </dd>
 <dt><code>Effects[&lt;idx&gt;]</code></dt><dd> Die jeweiligen Effects-Einträge  </dd>
