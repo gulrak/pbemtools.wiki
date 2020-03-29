@@ -62,6 +62,7 @@
   * [[#default|VorlageDokuCmdDefault]]
   * [[#dict|VorlageDokuCmdDict]]
   * [[#else|VorlageDokuCmdElse]]
+  * [[#encoding|VorlageDokuCmdEncoding]]
   * [[#every|VorlageDokuCmdEvery]]
   * [[#forever|VorlageDokuCmdForever]]
   * [[#func|VorlageDokuCmdFunc]]
