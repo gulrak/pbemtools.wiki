@@ -3,7 +3,7 @@
 Copyright (C) 1999-2021 by Steffen Schümann
 
 **EMail:** s.schuemann@pobox.com\
-**Support:** Die [Discussions hier](https://github.com/gulrak/pbemtools/discussions) und #vorlage auf dem [Eressea Discord](https://discord.gg/mjjNMS9u)\
+**Support:** [Discussions hier](https://github.com/gulrak/pbemtools/discussions) und #vorlage auf dem [Eressea Discord](https://discord.gg/mjjNMS9u)\
 **Web:** https://gulrak.de/pbemtools \
 **Dokumentation:** Steffen Schümann, Guido Saßmannshausen sowie einige freiwillige Helfer
 
