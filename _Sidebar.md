@@ -98,6 +98,7 @@
 * [[Report-Objekte|VorlageDokuReportObjekte]]
   * [[building|VorlageDokuObjBuilding]]
   * [[grenze|VorlageDokuObjGrenze]]
+  * [[gruppe|VorlageDokuObjGruppe]]
   * [[partei|VorlageDokuObjPartei]]
   * [[preise|VorlageDokuObjPreise]]
   * [[races|VorlageDokuObjRaces]]
