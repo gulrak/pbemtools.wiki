@@ -16,4 +16,4 @@ Das GRUPPE-Objekt enthält relevante Informationen zu einer Gruppe, also einer O
 
 ## Referenzen 
 
-[[region|VorlageDokuObjRegion]], [[unit|VorlageDokuObjRegion]]
+[[report|VorlageDokuObjReport]], [[unit|VorlageDokuObjRegion]]
