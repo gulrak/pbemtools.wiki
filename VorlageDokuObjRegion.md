@@ -32,7 +32,7 @@ unit[<enr>].region[<dx>,<dy>].<Attribut>
 <dt><code>Baeume</code></dt><dd> Anzahl der Bäume, die in der Region zur Zeit stehen  </dd>
 <dt><code>Bauern</code></dt><dd> Bevölkerungszahl der Bauern  </dd>
 <dt><code>Bauwerke</code></dt><dd> Identisch zu <code>building.size</code>, dessen Verwendung vorzuziehen ist  </dd>
-<dt><code>building.Size</code></dt><dd> Anzahl der <code>[[building|VorlageDokuObjBuilding]]</code> Objekte (bzw. Anzahl der Gebäude) in der Region  </dd>
+<dt><code>building.Size</code></dt><dd> Anzahl der <a href="VorlageDokuObjBuilding"><code>building</code></a> Objekte (bzw. Anzahl der Gebäude) in der Region  </dd>
 <dt><code>building[&lt;Index&gt;]</code></dt><dd> Ermöglicht den Zugriff auf die Gebäude in einer Region  </dd>
 <dt><code>Char</code></dt><dd> Kartenzeichen der Region für eine ASCII-Karte  </dd>
 <dt><code>Durchreise.size</code></dt><dd> Anzahl der Durchreise-Meldungen in der Region  </dd>
