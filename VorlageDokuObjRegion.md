@@ -41,14 +41,14 @@ unit[<enr>].region[<dx>,<dy>].<Attribut>
 <dt><code>Durchschiffung[&lt;Index&gt;]</code></dt><dd> Die jeweiligen Durchschiffungs-Meldungen  </dd>
 <dt><code>Effects.size</code></dt><dd> Anzahl der Effekte, die auf die Region wirken  </dd>
 <dt><code>Effects[&lt;Index&gt;]</code></dt><dd> Die jeweiligen Effects-Einträge  </dd>
-<dt><code>Einheiten</code></dt><dd> Identisch zu <code>[[unit|VorlageDokuObjUnit]].size</code>, dessen Verwendung vorzuziehen ist  </dd>
+<dt><code>Einheiten</code></dt><dd> Identisch zu <a href="VorlageDokuObjUnit"><code>unit.size</code></a>, dessen Verwendung vorzuziehen ist  </dd>
 <dt><code>Einnahmen</code></dt><dd> Silbermenge, die man letzte Runde ungefähr eingenommen hat  </dd>
 <dt><code>Eisen</code></dt><dd> Eisenvorrat im Berg, wenn zu sehen (-2 bedeutet die Menge ist unbekannt, -1 es gibt kein Eisen in der Region) </dd>
 <dt><code>Gewinn</code></dt><dd> Abschöpfbare Silbermenge mit Steuereintreiben oder Unterhalt ohne die Bauernrücklagen zu senken  </dd>
-<dt><code>grenze.Size</code></dt><dd> Anzahl der <code>[[grenze|VorlageDokuObjGrenze]]</code> Objekte in der Region  </dd>
-<dt><code>grenze[&lt;Index&gt;]</code></dt><dd> Zugriff auf die Subobjekte <code>[[grenze|VorlageDokuObjGrenze]]</code> über einen Index  </dd>
+<dt><code>grenze.Size</code></dt><dd> Anzahl der <a href="VorlageDokuObjGrenze"><code>grenze</code></a> Objekte in der Region  </dd>
+<dt><code>grenze[&lt;Index&gt;]</code></dt><dd> Zugriff auf die Subobjekte <a href="VorlageDokuObjGrenze"><code>grenze</code></a> über einen Index  </dd>
 <dt><code>Herb</code></dt><dd> Pseudo-Variable für das in der Region vorkommende Kraut (wird z.B. von [:globe_with_meridians:&nbsp;Magellan](http://eressea.upb.de/magellan) geschrieben)  </dd>
-<dt><code>Insel</code></dt><dd> Gibt die Zugehörigkeit zu einer Insel an (falls entsprechende [[Insel-Infos|VorlageDoku#insel]] im [:globe_with_meridians:&nbsp;Mercator](http://www.studis.de/Eressea/Tools/) bzw. Vorlage-Format gefunden wurden)  </dd>
+<dt><code>Insel</code></dt><dd> Gibt die Zugehörigkeit zu einer Insel an (falls entsprechende [[Insel-Infos|VorlageDoku#insel]] im <a href="http://www.studis.de/Eressea/Tools/">:globe_with_meridians:&nbsp;Mercator</a> bzw. Vorlage-Format gefunden wurden)  </dd>
 <dt><code>Laen</code></dt><dd> Laenvorrat im Berg, wenn zu sehen (-2 bedeutet die Menge ist unbekannt, -1 es gibt kein Laen in der Region) </dd>
 <dt><code>Land</code></dt><dd> ungleich <code>0</code>, wenn die Region eine Landregion ist  </dd>
 <dt><code>Lohn</code></dt><dd> Lohn, den die eigenen Einheiten (nicht die Bauern) für die Arbeit bekommen  </dd>
@@ -70,16 +70,16 @@ unit[<enr>].region[<dx>,<dy>].<Attribut>
 <dt><code>resource.Size</code></dt><dd> Gibt die Grösse der Resourcenliste an  </dd>
 <dt><code>resource[&lt;Index&gt;].&lt;Attribut&gt;</code></dt><dd> Zugriff auf Attribut der angegebenen Resource. Dabei kann der Index sowohl ein Integer als auch ein String sein.  </dd>
 <dt><code>Rekruten</code></dt><dd> Gibt an wieviele Bauern rekrutiert werden können  </dd>
-<dt><code>Schiffe</code></dt><dd> Identisch zu <code>[[ship|VorlageDokuObjShip]].size</code>, dessen Verwendung vorzuziehen ist  </dd>
-<dt><code>ship.Size</code></dt><dd> Anzahl der <code>[[ship|VorlageDokuObjShip]]</code> Objekte (bzw. Schiffe) in der Region  </dd>
+<dt><code>Schiffe</code></dt><dd> Identisch zu <code><a href="VorlageDokuObjShip">ship</a>.size</code>, dessen Verwendung vorzuziehen ist  </dd>
+<dt><code>ship.Size</code></dt><dd> Anzahl der <code><a href="VorlageDokuObjShip">ship</a></code> Objekte (bzw. Schiffe) in der Region  </dd>
 <dt><code>ship[&lt;Index&gt;]</code></dt><dd> Ermöglicht den Zugriff auf die Schiffe in einer Region  </dd>
 <dt><code>Silber</code></dt><dd> Silberreserven der Bauern in der Region  </dd>
 <dt><code>Silberpool</code></dt><dd> Eigene Silbermenge in der Region (d.h. der Wert ist gleichbedeutend mit <code>region.Pool.Silber</code>)  </dd>
 <dt><code>Steine</code></dt><dd> Anzahl der (sichtbar abbaubaren) Steine in der Region  </dd>
-<dt><code>Strasse</code></dt><dd> Prozentuale Fertigstellung der Strassen in der Region (für Spiele/Versionen ohne <code>[[grenze|VorlageDokuObjGrenze]]</code> Blöcke)  </dd>
+<dt><code>Strasse</code></dt><dd> Prozentuale Fertigstellung der Strassen in der Region (für Spiele/Versionen ohne <code><a href="VorlageDokuObjGrenze">grenze</a></code> Blöcke)  </dd>
 <dt><code>Terrain</code></dt><dd> Geländetyp der Region (Ozean, Berge, ...)  </dd>
-<dt><code>[[unit|VorlageDokuObjUnit]].Size</code></dt><dd> Anzahl der <code>[[unit|VorlageDokuObjUnit]]</code> Objekte in der Region (und somit Anzahl der sichtbaren Einheiten)  </dd>
-<dt><code>[[unit|VorlageDokuObjUnit]][&lt;Index&gt;]</code></dt><dd> Ermöglicht den Zugriff auf die Einheiten in einer Region  </dd>
+<dt><code><a href="VorlageDokuObjUnit">unit</a>.Size</code></dt><dd> Anzahl der <code><a href="VorlageDokuObjUnit">unit</a></code> Objekte in der Region (und somit Anzahl der sichtbaren Einheiten)  </dd>
+<dt><code><a href="VorlageDokuObjUnit">unit</a>[&lt;Index&gt;]</code></dt><dd> Ermöglicht den Zugriff auf die Einheiten in einer Region  </dd>
 <dt><code>Unterhalt</code></dt><dd> Maximale mit Unterhaltung eintreibbare Silbermenge  </dd>
 <dt><code>Verorkt</code></dt><dd> 1, falls die Region verorkt ist, 0 sonst.  </dd>
 <dt><code>X</code></dt><dd> x-Koordinate der Region  </dd>
