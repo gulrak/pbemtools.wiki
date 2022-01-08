@@ -4,7 +4,7 @@
 
 Das GRUPPE-Objekt enthält relevante Informationen zu einer Gruppe, also einer Organisationshilfe für Einheiten.
 
-`Gruppe` ist ein Unterobjekt von [[unit|VorlageDokuObjRegion]] wo es über `unit.gruppe.<Attribut>` benutzt wird, sowie von [[report|VorlageDokuObjReport]] wo es über einen fortlaufenden Index (`0` bis `report.gruppe.size`) als `report.gruppe[<Index>].<Attribut>` erreicht werden kann.
+`Gruppe` ist ein Unterobjekt von [[unit|VorlageDokuObjUnit]] wo es über `unit.gruppe.<Attribut>` benutzt wird, sowie von [[partei|VorlageDokuObjPartei]] wo es über einen fortlaufenden Index (`0` bis `partei.gruppe.size`) als `partei.gruppe[<Index>].<Attribut>` erreicht werden kann.
 
 ## Attribute 
 
@@ -16,4 +16,4 @@ Das GRUPPE-Objekt enthält relevante Informationen zu einer Gruppe, also einer O
 
 ## Referenzen 
 
-[[report|VorlageDokuObjReport]], [[unit|VorlageDokuObjRegion]]
+[[partei|VorlageDokuObjPartei]], [[unit|VorlageDokuObjRegion]]
