@@ -13,7 +13,7 @@ Als Richtlinie sind hier die Objekte bei Verwendung von Eressea-Reports beschrie
 Folgende erwähnenswerte Report-Objekte sind als Objekte bei Eressea-Reports u. A.
 vorhanden:
 
-[[building|VorlageDokuObjBuilding]], [[grenze|VorlageDokuObjGrenze]], [[partei|VorlageDokuObjPartei]],
+[[building|VorlageDokuObjBuilding]], [[grenze|VorlageDokuObjGrenze]], [[gruppe|VorlageDokuObjGruppe]], [[partei|VorlageDokuObjPartei]],
 [[preise|VorlageDokuObjPreise]], [[races|VorlageDokuObjRaces]], [[region|VorlageDokuObjRegion]],
 [[report|VorlageDokuObjReport]], [[ship|VorlageDokuObjShip]], [[things|VorlageDokuObjThings]],
 [[unit|VorlageDokuObjUnit]]
