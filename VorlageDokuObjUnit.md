@@ -52,7 +52,7 @@ Index kann dabei eine Zahl von `0` bis `region.einheiten-1` sein.
 <dt><code>&lt;Gegenstand&gt;</code></dt><dd> Menge von diesen Gegenstand (die Gegenstandsnamen müssen im Singular sein, wie im CR, Umlaute oder Umlautumschreibungen ist egal)  </dd>
 <dt><code>Gewicht</code></dt><dd> Gewicht der Einheit in GE  </dd>
 <dt><code>Gruppe</code></dt><dd> Ungleich 0, wenn die Einheit in einer Gruppe ist  </dd>
-<dt><code>Gruppe.&lt;attribut&gt;</code></dt><dd> Attribute der Gruppe, in der die Einheit ist  </dd>
+<dt><code>Gruppe.&lt;attribut&gt;</code></dt><dd> Attribute der [[Gruppe|VorlageDokuObjGruppe]], in der die Einheit ist  </dd>
 <dt><code>HasMetas</code></dt><dd> Ungleich 0, wenn die Einheit eigene Metabefehle hat  </dd>
 <dt><code>Hunger</code></dt><dd> Hungerflag  </dd>
 <dt><code>Kampfstatus</code></dt><dd> Kampfstatus der Einheit, wie im CR  </dd>
