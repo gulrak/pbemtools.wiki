@@ -9,7 +9,7 @@ Das GRUPPE-Objekt enthält relevante Informationen zu einer Gruppe, also einer O
 ## Attribute 
 
 <dl>
-<dt><code>Allianz[<PNr>]</code></dt><dd> Helfe-Status der Gruppe gegenüber der Partei <code>PNr</code>  </dd>
+<dt><code>Allianz[&lt;PNr&gt;]</code></dt><dd> Helfe-Status der Gruppe gegenüber der Partei <code>PNr</code>  </dd>
 <dt><code>Name</code></dt><dd> Name der Gruppe  </dd>
 <dt><code>Nummer</code></dt><dd> Base36-Nummer der Gruppe  </dd>
 </dl>
