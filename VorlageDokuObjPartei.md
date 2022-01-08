@@ -16,6 +16,7 @@ partei[<nummer>].<Attribut>
 
 <dl>
 <dt><code>AnzahlPersonen</code></dt><dd> Anzahl der Personen in der Partei (nur eigene Partei)  </dd>
+<dt><code>Allianz[&lt;PNr&gt;]</code></dt><dd> Der Helfe-Status der Partei des Partei-Objektes im Verhältnis zur Partei <code>&lt;PNr&gt;</code> </dd>
 <dt><code>Banner</code></dt><dd> Das Banner der Partei  </dd>
 <dt><code>Email</code></dt><dd> Die Adresse, unter der man den Spieler erreichen kann  </dd>
 <dt><code>Locale</code></dt><dd> Die eingestellte Sprache (nur eigene Partei)  </dd>
