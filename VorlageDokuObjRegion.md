@@ -51,7 +51,7 @@ unit[<enr>].region[<dx>,<dy>].<Attribut>
 <dt><code>Insel</code></dt><dd> Gibt die Zugehörigkeit zu einer Insel an (falls entsprechende [[Insel-Infos|VorlageDoku#insel]] im <a href="http://www.studis.de/Eressea/Tools/">:globe_with_meridians:&nbsp;Mercator</a> bzw. Vorlage-Format gefunden wurden)  </dd>
 <dt><code>Laen</code></dt><dd> Laenvorrat im Berg, wenn zu sehen (-2 bedeutet die Menge ist unbekannt, -1 es gibt kein Laen in der Region) </dd>
 <dt><code>Land</code></dt><dd> ungleich <code>0</code>, wenn die Region eine Landregion ist  </dd>
-<dt><code>Lohn</code></dt><dd> Lohn, den die eigenen Einheiten (nicht die Bauern) für die Arbeit bekommen  </dd>
+<dt><code>Lohn</code></dt><dd> Lohn den die Bauern bekommen</dd>
 <dt><code>Mallorn</code></dt><dd> ungleich <code>0</code>, wenn es sich bei den Bäumen um Mallorn handelt  </dd>
 <dt><code>Message.Size</code></dt><dd> Anzahl der Regionsmeldungen </dd>
 <dt><code>Message.[&lt;Index&gt;].&lt;Attribut&gt;</code></dt><dd> Ermöglicht den Zugriff auf die Attribute der Regionsmeldungen </dd>
