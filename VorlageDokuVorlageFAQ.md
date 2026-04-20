@@ -15,15 +15,9 @@
 
 #### Warum gibst Du den Source nicht heraus? Ist Vorlage so geheim? 
 
-Das ist eine sehr lange Geschichte, die ich nun damit abkürzen will, das sich das ändern wird.
-Ich habe mir vorgenommen das 20. Jahr dieses Projektes zum Anlass zu nehmen, es zu entstauben,
-nicht veröffentlichbaren Code zu ersetzen und nach einigen Releases die hoffentlich von Spielern
-als Fortschritt abgenickt werden, den Quelltext hier zu veröffentlichen. Sicher würde ich
-vieles heute anders implementieren, aber trotzdem wäre es schade um die viele Arbeit. :wink:
-
-Also, kein genaues Datum, vielleicht nicht pünktlich vor dem Jahresende, sicher nicht mehr als
-ein paar Monate ab jetzt, dann ist der soweit möglich entstaubte Source hier unter 3-Clause-BSD
-zu finden.
+Das ist eine sehr lange Geschichte, deren Details ich nun nicht mehr weiter erläutern möchte.
+Ich nutze etwas Zeit im Frühjahr 2026, um die Probleme, die das verhindern, aus der Welt zu
+schaffen. Die Arbeiten kommen aktuell ganz gut voran, und ich rechne in Q2 2026 damit.
 
 ----
 
